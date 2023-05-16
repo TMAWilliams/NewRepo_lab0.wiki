@@ -1,0 +1,3 @@
+Welcome to the NewRepo_lab0 wiki!
+
+Hello! I am just testing out everything to see what it does...
